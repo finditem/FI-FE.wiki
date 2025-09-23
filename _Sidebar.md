@@ -6,9 +6,10 @@
 
 - [팀원 소개](https://github.com/find-my-item/FMI-FE/wiki/%ED%8C%80%EC%9B%90-%EC%86%8C%EA%B0%9C)
 
-## 커밋 컨벤션
+## 컨벤션
 
 - [커밋 컨벤션](https://github.com/find-my-item/FMI-FE/wiki/%EC%BB%A4%EB%B0%8B-%EC%BB%A8%EB%B2%A4%EC%85%98)
+- [브랜치 컨벤션](https://github.com/find-my-item/FMI-FE/wiki/%EB%B8%8C%EB%9E%9C%EC%B9%98-%EC%BB%A8%EB%B2%A4%EC%85%98)
 
 ## 폴더 구조
 
