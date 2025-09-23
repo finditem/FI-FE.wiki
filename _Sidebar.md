@@ -9,10 +9,10 @@
 
 ## 컨벤션
 
+- [Labels](https://github.com/find-my-item/FMI-FE/wiki/Labels)
 - [PR 컨벤션](https://github.com/find-my-item/FMI-FE/wiki/PR-%EC%BB%A8%EB%B2%A4%EC%85%98)
 - [커밋 컨벤션](https://github.com/find-my-item/FMI-FE/wiki/%EC%BB%A4%EB%B0%8B-%EC%BB%A8%EB%B2%A4%EC%85%98)
 - [브랜치 컨벤션](https://github.com/find-my-item/FMI-FE/wiki/%EB%B8%8C%EB%9E%9C%EC%B9%98-%EC%BB%A8%EB%B2%A4%EC%85%98)
-- [Labels](https://github.com/find-my-item/FMI-FE/wiki/Labels)
 
 ## 폴더 구조
 
