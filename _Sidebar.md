@@ -13,7 +13,9 @@
 
 ## 폴더 구조
 
-- [폴더 구조](https://github.com/find-my-item/FMI-FE/wiki/%ED%8F%B4%EB%8D%94-%EA%B5%AC%EC%A1%B0)
+- [핵심 폴더 구조](https://github.com/find-my-item/FMI-FE/wiki/%ED%8F%B4%EB%8D%94-%EA%B5%AC%EC%A1%B0)
+- [app 폴더 구조](https://github.com/find-my-item/FMI-FE/wiki/%ED%8F%B4%EB%8D%94-%EA%B5%AC%EC%A1%B0#app-%ED%8F%B4%EB%8D%94-%EA%B5%AC%EC%A1%B0)
+- [components 폴더 구조](https://github.com/find-my-item/FMI-FE/wiki/%ED%8F%B4%EB%8D%94-%EA%B5%AC%EC%A1%B0#components-%ED%8F%B4%EB%8D%94-%EA%B5%AC%EC%A1%B0)
 
 ## CI/CD
 
