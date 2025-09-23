@@ -20,4 +20,6 @@
 
 ## CI/CD
 
-- [CI/CD](https://github.com/find-my-item/FMI-FE/wiki/CI-CD)
+- [배포](https://github.com/find-my-item/FMI-FE/wiki/CI-CD#%EB%B0%B0%ED%8F%AC)
+- [디자인 토큰](https://github.com/find-my-item/FMI-FE/wiki/CI-CD#%EB%94%94%EC%9E%90%EC%9D%B8-%ED%86%A0%ED%81%B0-%EB%B0%98%EC%98%81)
+- [Chromatic](https://github.com/find-my-item/FMI-FE/wiki/CI-CD#chromatic-%EB%B0%98%EC%98%81)
