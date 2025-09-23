@@ -1,4 +1,4 @@
-# Labels
+### Labels
 
 - `performance`: 성능 최적화, 로딩 속도 개선, 코드 스플리팅 등
 - `test`: 테스트 코드 작성/수정, QA 자동화 관련
