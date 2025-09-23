@@ -7,6 +7,12 @@
 
 - [팀원 소개](https://github.com/find-my-item/FMI-FE/wiki/%ED%8C%80%EC%9B%90-%EC%86%8C%EA%B0%9C)
 
+### 뽐내기 코너
+
+- [지권](https://github.com/find-my-item/FMI-FE/wiki/%ED%94%84%EB%A1%A0%ED%8A%B8%EC%97%94%EB%93%9C-%ED%95%98%EC%9D%B4%EB%9D%BC%EC%9D%B4%ED%8A%B8#%EC%A7%80%EA%B6%8C)
+- [형준](https://github.com/find-my-item/FMI-FE/wiki/%ED%94%84%EB%A1%A0%ED%8A%B8%EC%97%94%EB%93%9C-%ED%95%98%EC%9D%B4%EB%9D%BC%EC%9D%B4%ED%8A%B8#%ED%98%95%EC%A4%80)
+- [수현](https://github.com/find-my-item/FMI-FE/wiki/%ED%94%84%EB%A1%A0%ED%8A%B8%EC%97%94%EB%93%9C-%ED%95%98%EC%9D%B4%EB%9D%BC%EC%9D%B4%ED%8A%B8#%EC%88%98%ED%98%84)
+
 ## 컨벤션
 
 - [Labels](https://github.com/find-my-item/FMI-FE/wiki/Labels)
