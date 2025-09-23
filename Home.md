@@ -1,1 +1,1 @@
-Welcome to the FMI-FE wiki!
+### 프로젝트 설명 및 소개 준비 예정
